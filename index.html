@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aesthetic Landing Page</title>
+  <style>
+    :root{
+      --primary:#6c63ff;
+      --secondary:#ff6584;
+      --text:#333;
+      --bg:#f9f9ff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:var(--bg);color:var(--text);line-height:1.5}
+    header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.05);position:sticky;top:0;z-index:50}
+    nav{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+    nav .logo{font-size:22px;font-weight:700;color:var(--primary)}
+    nav ul{list-style:none;display:flex;gap:18px}
+    nav ul li a{text-decoration:none;color:var(--text);font-size:15px;transition:.2s}
+    nav ul li a:hover{color:var(--primary)}
+    .hero{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff}
+    .hero h1{font-size:40px;line-height:1.2;margin-bottom:14px}
+    .hero p{max-width:580px;margin:auto;font-size:18px;opacity:.9}
+    .hero .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+    .btn{background:#fff;color:var(--primary);border:0;padding:12px 22px;font-size:16px;border-radius:6px;cursor:pointer;transition:.2s;font-weight:600}
+    .btn:hover{transform:translateY(-2px)}
+    .btn.alt{background:transparent;border:2px solid #fff;color:#fff}
+    section{max-width:1100px;margin:0 auto;padding:60px 20px}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;text-align:center}
+    .card{background:#fff;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.08);padding:30px 22px;transition:.2s}
+    .card:hover{transform:translateY(-4px)}
+    .card h3{font-size:20px;margin-bottom:12px;color:var(--primary)}
+    .card p{font-size:15px;color:#555}
+    footer{background:#fff;padding:22px;text-align:center;font-size:14px;color:#777;margin-top:40px}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Aesthetica</div>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Aesthetica</h1>
+    <p>A modern, clean, and mobile-friendly landing page design to inspire your next project. Built with pure HTML & CSS, no frameworks required.</p>
+    <div class="cta">
+      <button class="btn">Get Started</button>
+      <button class="btn alt">Learn More</button>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2 style="text-align:center;font-size:28px;margin-bottom:34px;color:var(--primary)">Our Features</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Looks great on any device — mobile, tablet, or desktop.</p>
+      </div>
+      <div class="card">
+        <h3>Modern Design</h3>
+        <p>Clean layouts, smooth shadows, and vibrant gradients for an appealing look.</p>
+      </div>
+      <div class="card">
+        <h3>Easy to Customize</h3>
+        <p>Just edit the text, colors, or sections to make it your own in minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 style="text-align:center;font-size:28px;margin-bottom:20px;color:var(--primary)">About Us</h2>
+    <p style="max-width:720px;margin:auto;text-align:center;color:#555;font-size:16px">
+      Aesthetica is a demo project showcasing how you can create attractive, mobile-friendly websites with nothing but HTML and CSS. It's simple, fast, and visually appealing.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2 style="text-align:center;font-size:28px;margin-bottom:20px;color:var(--primary)">Contact</h2>
+    <p style="text-align:center;color:#555">Email us at <a href="mailto:sales@au99.pk">sales@au99.pk</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Aesthetica. All rights reserved.</p>
+  </footer>
+</body>
+</html>
